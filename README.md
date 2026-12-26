@@ -13,11 +13,11 @@ This repository showcases my journey in data analytics through practical project
 
 ## Projects
 
-| Project | Tools | Description |
-|---|---|---|
-| Coming Soon | Excel | Data analysis and dashboard |
-| Coming Soon | Power BI | Interactive business dashboard |
-| Coming Soon | SQL | Business case study |
+ | Tools | Description |
+ |---|---|
+ | Excel | Data analysis and dashboard |
+ | Power BI | Interactive business dashboard |
+ | SQL | Business case study |
 
 ## Objective
 
