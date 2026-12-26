@@ -11,13 +11,6 @@ This repository showcases my journey in data analytics through practical project
 - **SQL:** Data Extraction, Joins, Subqueries, Aggregations
 - **Python:** Pandas, NumPy, Matplotlib
 
-## Projects
-
- | Tools | Description |
- |---|---|
- | Excel | Data analysis and dashboard |
- | Power BI | Interactive business dashboard |
- | SQL | Business case study |
 
 ## Objective
 
